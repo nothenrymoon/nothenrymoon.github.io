@@ -17,6 +17,10 @@
   ],
   "dumbstuff": [
     {
+      "file": "Joe's Physique@29-sep-2026.png",
+      "thumbnail": "Joe's Physique.jpg"
+    },
+    {
       "file": "henroiet@27-sep-2026.png",
       "thumbnail": null
     },
@@ -83,6 +87,10 @@
   ],
   "edgystuff": [
     {
+      "file": "Henry again@19-nov-2026.png",
+      "thumbnail": "Henry again.jpg"
+    },
+    {
       "file": "ILL SHOW YOU WHOS NOT GOOD ENOUGH@27-sep-2026.png",
       "thumbnail": "ILL SHOW YOU WHOS NOT GOOD ENOUGH.jpg"
     },
@@ -105,6 +113,14 @@
     {
       "file": "ROBOTICS@5-jul-2026.png",
       "thumbnail": "ROBOTICS.jpg"
+    },
+    {
+      "file": "radiance fourwind@24-jun-2026.png",
+      "thumbnail": "radiance fourwind.jpg"
+    },
+    {
+      "file": "Milky Requiem@9-jun-2026.png",
+      "thumbnail": "Milky Requiem.jpg"
     },
     {
       "file": "g@31-may-2026.png",
@@ -137,6 +153,18 @@
     {
       "file": "HUSH@21-sep-2025.png",
       "thumbnail": "HUSH.jpg"
+    },
+    {
+      "file": "DONT MISS@19-may-2025.png",
+      "thumbnail": "DONT MISS.jpg"
+    },
+    {
+      "file": "DAISY DOO@7-jan-2025.png",
+      "thumbnail": "DAISY DOO.jpg"
+    },
+    {
+      "file": "tricky treaty@31-oct-2024.png",
+      "thumbnail": "tricky treaty.jpg"
     }
   ],
   "inktober2026": [
@@ -271,8 +299,8 @@
   ],
   "mainstuff": [
     {
-      "file": "Milky Requiem@9-jun-2026.png",
-      "thumbnail": "Milky Requiem.jpg"
+      "file": "henriet n guest@27-nov-2026.png",
+      "thumbnail": "henriet n guest.jpg"
     },
     {
       "file": "noobette and guesty 2@31-may-2026.png",
@@ -303,6 +331,10 @@
       "thumbnail": "sky.jpg"
     },
     {
+      "file": "Henriette Rheadstarr@5-feb-2026.png",
+      "thumbnail": "Henriette Rheadstarr.jpg"
+    },
+    {
       "file": "Hello 2026@3-jan-2026.png",
       "thumbnail": "Hello 2026.jpg"
     },
@@ -311,12 +343,28 @@
       "thumbnail": "shopkeep.jpg"
     },
     {
-      "file": "enemy@15-nov-2025.png",
-      "thumbnail": "enemy.jpg"
+      "file": "Shiraq's Dawn@23-may-2025.png",
+      "thumbnail": "Shiraq's Dawn.jpg"
     },
     {
-      "file": "battle@11-nov-2025.png",
-      "thumbnail": "battle.jpg"
+      "file": "old self@15-jan-2025.png",
+      "thumbnail": "old self.jpg"
+    },
+    {
+      "file": "WENDA AND GREY@21-nov-2024.png",
+      "thumbnail": "WENDA AND GREY.jpg"
+    },
+    {
+      "file": "Path@28-sep-2024.png",
+      "thumbnail": "Path.jpg"
+    },
+    {
+      "file": "Just Like Old Times, Brother@27-feb-2023.png",
+      "thumbnail": null
+    },
+    {
+      "file": "AR@30-dec-2022.png",
+      "thumbnail": "AR.jpg"
     }
   ]
 }
