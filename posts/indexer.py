@@ -157,26 +157,37 @@ with books_output.open("w", encoding="utf-8") as file:
 
 comics_manifest = {}
 
-for folder in comics_path.iterdir():
+for category in comics_path.iterdir():
 
-    if not folder.is_dir():
+    if not category.is_dir():
         continue
 
-    cover = None
+    category_data = {}
 
-    for file in folder.iterdir():
-        if (
-            file.is_file()
-            and file.stem.lower() == "cover"
-            and file.suffix.lower() in image_extensions
-        ):
-            cover = file.name
-            break
+    for folder in category.iterdir():
 
-    comics_manifest[folder.name] = {
-        "cover": cover
-    }
+        if not folder.is_dir():
+            continue
 
+        cover = None
+
+        for file in folder.iterdir():
+            if (
+                file.is_file()
+                and file.stem.lower() == "cover"
+                and file.suffix.lower() in image_extensions
+            ):
+                cover = file.name
+                break
+
+        category_data[folder.name] = {
+            "cover": cover
+        }
+
+    comics_manifest[category.name] = dict(sorted(category_data.items()))
+
+
+comics_manifest = dict(sorted(comics_manifest.items()))
 
 with comics_output.open("w", encoding="utf-8") as file:
     json.dump(

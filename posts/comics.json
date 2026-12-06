@@ -1,8 +1,15 @@
 {
-  "TEST": {
-    "cover": "cover.jpg"
+  "TEST_CATEGORY": {
+    "TEST": {
+      "cover": "cover.jpg"
+    },
+    "TEST - Copy": {
+      "cover": "cover.jpg"
+    }
   },
-  "TEST - Copy": {
-    "cover": "cover.jpg"
+  "TEST_CATEG_2": {
+    "TEST": {
+      "cover": "cover.jpg"
+    }
   }
 }
