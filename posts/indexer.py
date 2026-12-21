@@ -169,19 +169,18 @@ for category in comics_path.iterdir():
         if not folder.is_dir():
             continue
 
-        cover = None
+        coverThumb = None
 
         for file in folder.iterdir():
             if (
                 file.is_file()
-                and file.stem.lower() == "cover"
+                and file.stem.lower() == "coverthumb"
                 and file.suffix.lower() in image_extensions
             ):
-                cover = file.name
-                break
+                coverThumb = file.name
 
         category_data[folder.name] = {
-            "cover": cover
+            "coverThumb": coverThumb
         }
 
     comics_manifest[category.name] = dict(sorted(category_data.items()))

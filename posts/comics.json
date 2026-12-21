@@ -1,15 +1,12 @@
 {
-  "TEST_CATEGORY": {
+  "MainStory": {
     "TEST": {
-      "cover": "cover.jpg"
-    },
-    "TEST - Copy": {
-      "cover": "cover.jpg"
+      "coverThumb": "coverThumb.jpg"
     }
   },
-  "TEST_CATEG_2": {
-    "TEST": {
-      "cover": "cover.jpg"
+  "Sidequests": {
+    "Mad Artistry": {
+      "coverThumb": "coverThumb.jpg"
     }
   }
 }
